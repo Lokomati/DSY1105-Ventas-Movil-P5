@@ -1,0 +1,5 @@
+MATERIAL DE PRUEBA (todo ficticio)
+
+qr/              -> Abre estas imagenes en el PC/otro celular y escanealas con el boton QR del formulario.
+                    qr_INVALIDO_prueba_error.png debe mostrar el error "no contiene un codigo valido".
+comprobantes/    -> Copialas a la galeria del celular y adjuntalas con el boton "Galeria".
