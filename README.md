@@ -83,4 +83,4 @@ La carpeta `demo_assets/` incluye códigos QR y comprobantes de ejemplo para pro
 8. Cerrar la aplicación por completo y volver a abrirla para comprobar la persistencia real en Room.
 
 Trello :
-https://trello.com/invite/b/6b1716456c89be67f75b9a82/ATTIa82e7a02f4328dd7dbd029e53fa3f9002067E738/examen-ventas-movil
+https://trello.com/b/vAzTw9cd/examen-ventas-movil
